@@ -4,6 +4,8 @@ A full-stack flashcard web app for creating decks and studying cards with spaced
 
 **Built with:** Vue 3, Vue Router, Pinia, FastAPI, SQLModel, SQLite, JWT, pytest
 
+I built the deck, card API and pages. The login, spaced repetition, study mode, and tests were built with AI (Claude).
+
 ## Features
 - Register and log in; each user only sees their own decks
 - Create, edit and delete decks and cards
